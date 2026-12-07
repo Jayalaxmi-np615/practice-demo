@@ -1,0 +1,2 @@
+echo "Hello Git" > abc.txt
+echo "Learning GitHub" > file2.txt
